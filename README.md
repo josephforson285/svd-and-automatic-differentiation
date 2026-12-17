@@ -39,3 +39,19 @@ This is Himmelblau's function, a standard test for optimisation algorithms. It h
 | Surface | Contours |
 |---|---|
 | ![3D surface of the function](figures/surface.png) | ![Contour plot of the function](figures/contour.png) |
+
+## Running the notebook
+
+```bash
+git clone https://github.com/josephforson285/svd-and-automatic-differentiation.git
+cd svd-and-automatic-differentiation
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+jupyter notebook svd_autodiff_optimisation.ipynb
+```
+
+Run the cells in order. To try your own picture, change `img_path` in the first code cell.
+
+## Author
+
+Joseph Forson
